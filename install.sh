@@ -2,6 +2,6 @@
 # symlink dotfiles vao $HOME
 set -e
 cd "$(dirname "$0")"
-for f in .bashrc .vimrc; do
+for f in .bashrc .vimrc .tmux.conf; do
   ln -sfv "$PWD/$f" "$HOME/$f"
 done
