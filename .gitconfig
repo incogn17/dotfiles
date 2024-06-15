@@ -1,0 +1,18 @@
+[include]
+    path = ~/.gitconfig.local
+[core]
+    editor = vim
+    autocrlf = input
+[pull]
+    rebase = true
+[init]
+    defaultBranch = main
+[alias]
+    co = checkout
+    br = branch
+    ci = commit
+    st = status -sb
+    lg = log --oneline --graph --decorate -20
+    amend = commit --amend --no-edit
+    undo = reset --soft HEAD~1
+    unstage = reset HEAD --
